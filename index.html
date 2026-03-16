@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Happy Birthday ❤️</title>
+
+<style>
+
+body{
+margin:0;
+height:100vh;
+background:linear-gradient(#020111,#191621);
+font-family:Poppins,sans-serif;
+color:white;
+overflow:hidden;
+display:flex;
+justify-content:center;
+align-items:center;
+flex-direction:column;
+text-align:center;
+}
+
+.star{
+position:absolute;
+width:2px;
+height:2px;
+background:white;
+animation:twinkle 2s infinite alternate;
+}
+
+@keyframes twinkle{
+from{opacity:0.2;}
+to{opacity:1;}
+}
+
+.envelope{
+width:220px;
+height:150px;
+background:#ff6f91;
+position:relative;
+cursor:pointer;
+border-radius:10px;
+display:flex;
+align-items:center;
+justify-content:center;
+font-weight:bold;
+}
+
+.envelope:before{
+content:"";
+position:absolute;
+top:-75px;
+border-left:110px solid transparent;
+border-right:110px solid transparent;
+border-bottom:75px solid #ff8fab;
+}
+
+.cake{
+display:none;
+font-size:120px;
+cursor:pointer;
+}
+
+.message{
+display:none;
+max-width:700px;
+background:rgba(255,255,255,0.1);
+padding:30px;
+border-radius:20px;
+margin-top:20px;
+line-height:1.7;
+backdrop-filter:blur(8px);
+}
+
+button{
+margin-top:20px;
+padding:10px 20px;
+border:none;
+border-radius:20px;
+cursor:pointer;
+font-size:16px;
+}
+
+</style>
+</head>
+
+<body>
+
+<h2>💌 Click the envelope 💌</h2>
+
+<div class="envelope" onclick="openEnvelope()">
+OPEN
+</div>
+
+<div class="cake" id="cake" onclick="blowCandle()">
+🎂
+<p style="font-size:16px">Click the cake to blow the candle</p>
+</div>
+
+<div class="message" id="message">
+<h2>Happy birthday to my girlfriend ❤️</h2>
+
+<p>
+Aku cuma mau bilang kalo aku sayang banget sama kamu. I hope today becomes one of the happiest days for you. Thank you for always being such an amazing person in my life sayang. You're my everything for meeee can't u seeeee wkwkkwkwkw. I’m so grateful to have you.
+</p>
+
+<p>
+Aku tahu kadang hidup ndak selalu mudah dan banyak sekali rintangannya, tapi aku percaya kamu kuat dan kamu pasti bisa through and face all of it sayang. I’ll always support you and be here for you no matter what. 🤍
+</p>
+
+<p>
+Thank you for everything, semua yang udah kamu kasih dan lakuin ke aku, makasih buat udah support aku dihari hariku. You truly mean everything to me. I’m really proud of you and the person you are.
+</p>
+
+<p>
+Be crazy, be happy, be everything you want in your life. Be yourself okey, and always i wanna say every years don't let people drive your life ya sayang. ♥️
+</p>
+
+<p>
+Sekali lagi, happy birthday cengku. I love you so much and I hope all your dreams come true calon bu guru ehehehhe. ❤️
+</p>
+
+</div>
+
+<script>
+
+function openEnvelope(){
+document.querySelector(".envelope").style.display="none";
+document.querySelector("h2").style.display="none";
+document.getElementById("cake").style.display="block";
+}
+
+function blowCandle(){
+document.getElementById("cake").style.display="none";
+document.getElementById("message").style.display="block";
+}
+
+function createStars(){
+for(let i=0;i<120;i++){
+let star=document.createElement("div");
+star.className="star";
+star.style.left=Math.random()*100+"vw";
+star.style.top=Math.random()*100+"vh";
+star.style.animationDuration=(Math.random()*3+1)+"s";
+document.body.appendChild(star);
+}
+}
+
+createStars();
+
+</script>
+
+</body>
+</html>
